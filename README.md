@@ -14,6 +14,12 @@ Adds **DDPM Flow** and **DPM++ 2S a** to the **Sampling method** dropdown. **DDP
 
 <p align="center"><img src=".github/images/ddpm-flow.jpg" alt="The same Anima seed with Euler a, with DDPM Flow and with the usual DDPM formula, which comes out with blown-out colors" width="900"></p>
 
+<p align="center">Also on <b>Moss</b> and <b>Krea 2</b>, with the same seed for each sampler:</p>
+
+<p align="center"><img src=".github/images/ddpm-flow-moss.jpg" alt="Moss: the same seed with Euler, Euler a and DDPM Flow" width="900"></p>
+
+<p align="center"><img src=".github/images/ddpm-flow-krea2.jpg" alt="Krea 2: the same seed with Euler, Euler a and DDPM Flow" width="900"></p>
+
 ---
 
 ## 🆕 What's New
@@ -38,7 +44,7 @@ Adds **DDPM Flow** and **DPM++ 2S a** to the **Sampling method** dropdown. **DDP
 
 ### DDPM Flow
 
-- **Flow models (Anima, Flux, Z-Image...):** the DDPM in ComfyUI and reForge is written for SD and SDXL. On a flow model it aims at the wrong noise level at every step, and the colors blow out. DDPM Flow takes the model type into account.
+- **Flow models (Anima, Moss, Krea 2, Flux, Z-Image...):** the DDPM in ComfyUI and reForge is written for SD and SDXL. On a flow model it aims at the wrong noise level at every step, and the colors blow out. DDPM Flow takes the model type into account.
 - **SD 1.5, SDXL, Illustrious, NoobAI:** DDPM Flow gives the same result as the usual DDPM. DDPM and **Euler a** are the same math there. With the same seed and schedule type they give the same image, apart from small details that come from rounding. DDPM has no eta, so it stays the same if you change **Eta for k-diffusion samplers**.
 
 On a flow model, DDPM Flow and Euler a give different images.
