@@ -14,7 +14,7 @@ Adds **DDPM Flow** and **DPM++ 2S a** to the **Sampling method** dropdown. **DDP
 
 <p align="center"><img src=".github/images/ddpm-flow.jpg" alt="The same Anima seed with Euler a, with DDPM Flow and with the usual DDPM formula, which comes out with blown-out colors" width="900"></p>
 
-<p align="center">Anime on <b>Anima Turbo</b>, 8 steps, Beta schedule:</p>
+<p align="center">Anime on <b>Anima Turbo</b>, 8 steps, Simple schedule:</p>
 
 <p align="center"><img src=".github/images/ddpm-flow-anime.jpg" alt="Anima Turbo: the same seed with Euler, Euler a, ER SDE and DDPM Flow" width="900"></p>
 
