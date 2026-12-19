@@ -20,7 +20,7 @@ Adds **DDPM Flow** and **DPM++ 2S a** to the **Sampling method** dropdown. **DDP
 
 ### v0.1.0 - First Release
 
-- **DDPM Flow**, DDPM for flow models (Anima, Flux, Z-Image...) that also works on SD 1.5 and SDXL
+- **DDPM - Anima**, DDPM for flow models (Anima, Flux, Z-Image...) that also works on SD 1.5 and SDXL
 - **DPM++ 2S a**, the original sampler for SD 1.5 and SDXL
 
 ---
