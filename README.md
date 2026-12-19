@@ -3,7 +3,7 @@
 <div align="center">
 
 [![Forge Neo](https://img.shields.io/badge/Forge-Neo-blue)](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)
-[![Version](https://img.shields.io/badge/Version-0.1.0-brightgreen)](https://github.com/eduardoabreu81/sd-samplers-plus)
+[![Version](https://img.shields.io/badge/Version-0.1.1-brightgreen)](https://github.com/eduardoabreu81/sd-samplers-plus)
 [![License](https://img.shields.io/badge/License-AGPL--3.0-green.svg)](LICENSE)
 
 > **Extension for [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**
@@ -23,6 +23,11 @@ Adds **DDPM Flow** and **DPM++ 2S a** to the **Sampling method** dropdown. **DDP
 ---
 
 ## 🆕 What's New
+
+### v0.1.1 - DDPM Flow
+
+- **DDPM - Anima is now DDPM Flow** - it works on every flow model (Anima, Moss, Krea 2, Flux, Z-Image...), not only Anima, so the name says that now
+- **Images made with v0.1.0 still load** - pasting their infotext picks DDPM Flow by itself, also for the Hires sampler
 
 ### v0.1.0 - First Release
 
