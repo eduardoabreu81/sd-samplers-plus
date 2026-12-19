@@ -10,9 +10,9 @@
 
 </div>
 
-Adds **DDPM - Anima** and **DPM++ 2S a** to the **Sampling method** dropdown. **DDPM - Anima** is DDPM rewritten so it also works on flow models like **Anima**, where the usual formula breaks the image.
+Adds **DDPM Flow** and **DPM++ 2S a** to the **Sampling method** dropdown. **DDPM Flow** is DDPM rewritten so it also works on flow models like **Anima**, where the usual formula breaks the image.
 
-<p align="center"><img src=".github/images/ddpm-anima.jpg" alt="The same Anima seed with Euler a, with DDPM - Anima and with the usual DDPM formula, which comes out with blown-out colors" width="900"></p>
+<p align="center"><img src=".github/images/ddpm-flow.jpg" alt="The same Anima seed with Euler a, with DDPM Flow and with the usual DDPM formula, which comes out with blown-out colors" width="900"></p>
 
 ---
 
@@ -20,7 +20,7 @@ Adds **DDPM - Anima** and **DPM++ 2S a** to the **Sampling method** dropdown. **
 
 ### v0.1.0 - First Release
 
-- **DDPM - Anima**, DDPM for flow models (Anima, Flux, Z-Image...) that also works on SD 1.5 and SDXL
+- **DDPM Flow**, DDPM for flow models (Anima, Flux, Z-Image...) that also works on SD 1.5 and SDXL
 - **DPM++ 2S a**, the original sampler for SD 1.5 and SDXL
 
 ---
@@ -29,19 +29,19 @@ Adds **DDPM - Anima** and **DPM++ 2S a** to the **Sampling method** dropdown. **
 
 | Sampler | Model calls per step | Automatic schedule |
 |---|---|---|
-| **DDPM - Anima** | 1 | the model's own |
+| **DDPM Flow** | 1 | the model's own |
 | **DPM++ 2S a** | 2, so it takes about twice as long as Euler a | Karras |
 
 - Both work in txt2img, img2img, Hires. fix, the X/Y/Z plot and the API
 - Images made in reForge or A1111 with **DPM++ 2S a** load with it, instead of falling back to the first sampler on the list
 - The noise comes from Forge's own seeded generator, as with Euler a, so the same seed gives the same image
 
-### DDPM - Anima
+### DDPM Flow
 
-- **Flow models (Anima, Flux, Z-Image...):** the DDPM in ComfyUI and reForge is written for SD and SDXL. On a flow model it aims at the wrong noise level at every step, and the colors blow out. DDPM - Anima takes the model type into account.
-- **SD 1.5, SDXL, Illustrious, NoobAI:** DDPM - Anima gives the same result as the usual DDPM. DDPM and **Euler a** are the same math there. With the same seed and schedule type they give the same image, apart from small details that come from rounding. DDPM has no eta, so it stays the same if you change **Eta for k-diffusion samplers**.
+- **Flow models (Anima, Flux, Z-Image...):** the DDPM in ComfyUI and reForge is written for SD and SDXL. On a flow model it aims at the wrong noise level at every step, and the colors blow out. DDPM Flow takes the model type into account.
+- **SD 1.5, SDXL, Illustrious, NoobAI:** DDPM Flow gives the same result as the usual DDPM. DDPM and **Euler a** are the same math there. With the same seed and schedule type they give the same image, apart from small details that come from rounding. DDPM has no eta, so it stays the same if you change **Eta for k-diffusion samplers**.
 
-On a flow model, DDPM - Anima and Euler a give different images.
+On a flow model, DDPM Flow and Euler a give different images.
 
 ### DPM++ 2S a
 
@@ -66,9 +66,9 @@ There are no settings. To hide one of the two, use **Settings** → **Hide Sampl
 
 ## 🤝 Other sampler extensions
 
-Both work side by side with **[Kitchen Samplers](https://github.com/sca-285/sd-kitchen-samplers)** and **[sd_forge_neo_extra_samplers](https://github.com/Panchovix/sd_forge_neo_extra_samplers)**. Kitchen Samplers has its own **DDPM**, the usual one for SD and SDXL, and it stays on the list next to **DDPM - Anima**. If another extension already lists a **DPM++ 2S a**, that one is kept.
+Both work side by side with **[Kitchen Samplers](https://github.com/sca-285/sd-kitchen-samplers)** and **[sd_forge_neo_extra_samplers](https://github.com/Panchovix/sd_forge_neo_extra_samplers)**. Kitchen Samplers has its own **DDPM**, the usual one for SD and SDXL, and it stays on the list next to **DDPM Flow**. If another extension already lists a **DPM++ 2S a**, that one is kept.
 
-**Not supported:** reForge. It has DPM++ 2S a built in, but not DDPM - Anima.
+**Not supported:** reForge. It has DPM++ 2S a built in, but not DDPM Flow.
 
 ---
 

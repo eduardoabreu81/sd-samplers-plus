@@ -17,8 +17,22 @@ ENTRIES = [
         {"scheduler": "karras", "uses_ensd": True, "second_order": True},
     ),
     # A name of its own: the "DDPM" of ComfyUI, reForge and other extensions only works on SD / SDXL
-    ("DDPM - Anima", solvers.sample_ddpm, ["ddpm_anima"], {"uses_ensd": True}),
+    ("DDPM Flow", solvers.sample_ddpm, ["ddpm_flow"], {"uses_ensd": True}),
 ]
+
+# Names from earlier versions. Infotext is matched by the exact name, not by alias, so they are renamed on paste.
+OLD_NAMES = {"DDPM - Anima": "DDPM Flow"}
+
+
+def rename_old_names(infotext, params):
+    for key in ("Sampler", "Hires sampler"):
+        value = params.get(key)
+        if not isinstance(value, str):
+            continue
+        for old, new in OLD_NAMES.items():
+            if value == old or value.startswith(old + " "):  # old infotext may append the schedule type
+                params[key] = new + value[len(old) :]
+                break
 
 
 def register():
